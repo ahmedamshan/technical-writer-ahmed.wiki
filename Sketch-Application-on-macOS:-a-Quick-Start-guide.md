@@ -9,7 +9,7 @@
 You can get started by downloading a 30-days free trial of the Mac app.
 
 1. Open your Chrome browser.
-2. Navigate to the Sketch Homepage ([sketch.com](https://www.sketch.com/)).  
+2. Navigate to the **[Sketch](https://www.sketch.com/)** Homepage.  
 3. Click on the Try it for free button on the top right corner of the webpage. This will initiate the download of a .zip package, which will appear in the Downloads bar at the bottom of the webpage.  
 ![image](https://github.com/ahmedamshan/user-assistance-ahmed/blob/main/Sign%20in.png)
 4. Click on the arrow on the right side of the file and select Open.  
