@@ -1,10 +1,10 @@
-# Sketch on macOS: a Quick Start guide
+## Sketch on macOS: a Quick Start guide
 
-## Concept: What is Sketch?
+### Concept: What is Sketch?
 
 **Sketch** is a vector graphics editor mainly used for the UX design of mobile apps and websites. It is an intuitive software that allows first-time users to quickly get familiarized with graphic design tools. Sketch can also be integrated with third-party extensions which users can download depending on their needs.  
 
-## Task 1: How to download Sketch on your Mac using Chrome
+### Task 1: How to download Sketch on your Mac using Chrome
 
 You can get started by downloading a 30-days free trial of the Mac app.
 
@@ -18,7 +18,7 @@ You can get started by downloading a 30-days free trial of the Mac app.
 6. On the pop-up window, select Open.
 7. You are now ready to start your first project on Sketch.
 
-## Task 2: How to start your first project on Sketch
+### Task 2: How to start your first project on Sketch
 1. Sketch will show a Documents window. First off, you should decide whether you want to work on a blank document or on a template.
     * **Blank document**
         1. On the left side of the Documents window, click on **Recent documents**.  
@@ -28,7 +28,7 @@ You can get started by downloading a 30-days free trial of the Mac app.
         2. Double-click on the plus icon labeled as **New Document**.  
 2. You are now ready to edit your project.
 
-## Reference: The components of the Sketch main view
+### Reference: The components of the Sketch main view
 
 ![image](https://github.com/ahmedamshan/user-assistance-ahmed/blob/main/sketch%20main%20view.png)
 
@@ -42,7 +42,7 @@ You can get started by downloading a 30-days free trial of the Mac app.
 
 5. **The Components List**. Here you can find a list of all symbols, text styles, and layer styles you have employed in your document.
 
-## Task 3: How to add and modify text in your artboard
+### Task 3: How to add and modify text in your artboard
 
 1. Click on Insert > Text.   
 ![image](https://github.com/ahmedamshan/user-assistance-ahmed/blob/main/insert%20text.png)  
@@ -52,7 +52,7 @@ You can get started by downloading a 30-days free trial of the Mac app.
 ![image](https://github.com/ahmedamshan/user-assistance-ahmed/blob/main/inspector%20menu.png)  
 5. To move the text, drag and drop the textbox anywhere across your artboard.
 
-## Task 4: How to add and modify shapes in your artboard
+### Task 4: How to add and modify shapes in your artboard
 
 1. Click on Insert > Shape.
 2. Select the type of shape you want to insert.
@@ -61,7 +61,7 @@ You can get started by downloading a 30-days free trial of the Mac app.
 ![image](https://github.com/ahmedamshan/user-assistance-ahmed/blob/main/border%20colors.png)
 5. To move the shape, drag and drop it anywhere across your artboard.
 
-## Task 5: How to add a vector to your artboard
+### Task 5: How to add a vector to your artboard
 
 1. Click on Insert > Vector.
 2. Click anywhere in the canvas to anchor the first point of your vector shape.
