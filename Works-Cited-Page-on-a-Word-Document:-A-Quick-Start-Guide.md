@@ -1,11 +1,11 @@
-# Concepts:
-## What is a Word document?
+## Concepts:
+### What is a Word document?
 Word is a word-processing application used to write any document on any platform, mobile, or desktop. You can integrate Word with third-party extensions, depending on your needs.
-## What is a Works Cited page?
+### What is a Works Cited page?
 You can use the Works Cited page in Word for any Modern Language Association (MLA) paper for humanity, liberal arts, or an English-related research topic. MLA is a style guide. Use MLA to keep the outside support in research papers organized and consistent with the above. Word-processing platform has an integrated Works Cited plugin for formatting according to the MLA style guide.
-## Prerequisites:
+### Prerequisites:
 Before beginning, make sure to install the Word application on your computer.
-## Tasks:
+### Tasks:
 1. Open Word.
 2. Create a **New Blank** Document.
 3. On the _Toolbar_, click on **References**.
@@ -32,16 +32,16 @@ Before beginning, make sure to install the Word application on your computer.
 9. Click **Ok**, when done.
 10. The created citation will be automatically placed under the _Current List_.
 11. Create more citations as required, by repeating steps 1-9. Once done, click **Close**.
-## How to insert works cited, using the integrated plugin in Word.
+### How to insert works cited, using the integrated plugin in Word.
 1. Click on **Bibliography**, under the _References tab_ at the toolbar, in _Citations & Bibliography_.
 2. In the dropdown menu, select **Works Cited**.
 3. To update the list, click on the formatted Works Cited. Click on **Update Citations and Bibliography**.
 
 ![image](https://github.com/ahmedamshan/technical-writer-ahmed/blob/main/works%20cited.png)
 
-## Results:
+### Results:
 You have now completed the Works Cited page for the MLA research paper.
-## Reference:
-### Components of a website article entry
+### Reference:
+**Components of a website article entry**
 
 ![image](https://github.com/ahmedamshan/technical-writer-ahmed/blob/main/website%20article%20entry.png)
