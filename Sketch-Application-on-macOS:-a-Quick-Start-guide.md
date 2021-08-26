@@ -10,10 +10,14 @@ You can get started by downloading a 30-days free trial of the Mac app.
 
 1. Open your Chrome browser.
 2. Navigate to the **[Sketch](https://www.sketch.com/)** Homepage.  
-3. Click on the Try it for free button on the top right corner of the webpage. This will initiate the download of a .zip package, which will appear in the Downloads bar at the bottom of the webpage.  
+3. Click on the Try it for free button on the top right corner of the webpage. This will initiate the download of a .zip package, which will appear in the Downloads bar at the bottom of the webpage.
+
 ![image](https://github.com/ahmedamshan/user-assistance-ahmed/blob/main/Sign%20in.png)
-4. Click on the arrow on the right side of the file and select Open.  
+
+4. Click on the arrow on the right side of the file and select Open.
+ 
 ![image](https://github.com/ahmedamshan/user-assistance-ahmed/blob/main/download%20software.png)
+
 5. Once the Sketch app appears in your Downloads folder, double-click on it. This will prompt a pop-up window, in which you will be asked to confirm if you want to open Sketch.
 6. On the pop-up window, select Open.
 7. You are now ready to start your first project on Sketch.
@@ -44,12 +48,16 @@ You can get started by downloading a 30-days free trial of the Mac app.
 
 ### Task 3: How to add and modify text in your artboard
 
-1. Click on Insert > Text.   
-![image](https://github.com/ahmedamshan/user-assistance-ahmed/blob/main/insert%20text.png)  
+1. Click on Insert > Text.
+   
+![image](https://github.com/ahmedamshan/user-assistance-ahmed/blob/main/insert%20text.png)
+  
 2. Click anywhere on your canvas to open a text box.
 3. Type your text in the text box.
-4. To adjust size, font, and style, you can use the Inspector menu.     
-![image](https://github.com/ahmedamshan/user-assistance-ahmed/blob/main/inspector%20menu.png)  
+4. To adjust size, font, and style, you can use the Inspector menu.
+     
+![image](https://github.com/ahmedamshan/user-assistance-ahmed/blob/main/inspector%20menu.png)
+  
 5. To move the text, drag and drop the textbox anywhere across your artboard.
 
 ### Task 4: How to add and modify shapes in your artboard
@@ -57,19 +65,28 @@ You can get started by downloading a 30-days free trial of the Mac app.
 1. Click on Insert > Shape.
 2. Select the type of shape you want to insert.
 3. Click anywhere on your canvas and drag your cursor to insert and adjust the size of the shape.
-4. To adjust fill and border colors, you can use the Inspector menu.  
+4. To adjust fill and border colors, you can use the Inspector menu.
+ 
 ![image](https://github.com/ahmedamshan/user-assistance-ahmed/blob/main/border%20colors.png)
+
 5. To move the shape, drag and drop it anywhere across your artboard.
 
 ### Task 5: How to add a vector to your artboard
 
 1. Click on Insert > Vector.
 2. Click anywhere in the canvas to anchor the first point of your vector shape.
-3. To create a straight line, just click anywhere else in the canvas. This will create two points connected by a straight line.  
+3. To create a straight line, just click anywhere else in the canvas. This will create two points connected by a straight line.
+  
 ![image](https://github.com/ahmedamshan/user-assistance-ahmed/blob/main/straight%20line.png)
-4. To create a curved line, click anywhere else, drag, and adjust the curve of the line until you are satisfied.  
+
+4. To create a curved line, click anywhere else, drag, and adjust the curve of the line until you are satisfied.
+  
 ![image](https://github.com/ahmedamshan/user-assistance-ahmed/blob/main/curved%20line.png)
-5. Keep anchoring points, one after the other, as you draw your shape.  
+
+5. Keep anchoring points, one after the other, as you draw your shape.
+  
 ![image](https://github.com/ahmedamshan/user-assistance-ahmed/blob/main/anchoring%20points.png)
-6. To close the vector into a shape, create your lines and, as the last action, click on the first point you anchored. You can now adjust the color of the borders and also its fill color using the Inspector.  
+
+6. To close the vector into a shape, create your lines and, as the last action, click on the first point you anchored. You can now adjust the color of the borders and also its fill color using the Inspector.
+  
 ![image](https://github.com/ahmedamshan/user-assistance-ahmed/blob/main/anchor%20and%20straight%20line.png)
