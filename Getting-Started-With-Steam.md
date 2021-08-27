@@ -2,7 +2,7 @@
 In this topic, you will learn how to get started with Steam. Here are the features this guide is going to cover:
 1. **[What is Steam?](https://github.com/ahmedamshan/technical-writer-ahmed/wiki/Getting-Started-With-Steam#what-is-steam-and-its-uses)**
 2. **[How to add friends?](https://github.com/ahmedamshan/technical-writer-ahmed/wiki/Getting-Started-With-Steam#how-to-add-friends)**
-3. **[How to search for games?](https://github.com/ahmedamshan/technical-writer-ahmed/wiki/Getting-Started-With-Steam/_edit#how-to-search-for-games)**
+3. [How to search for games?](https://github.com/ahmedamshan/technical-writer-ahmed/wiki/Getting-Started-With-Steam#how-to-search-for-games)
 4. **[How to add games to your wish list?](https://github.com/ahmedamshan/technical-writer-ahmed/wiki/Getting-Started-With-Steam/_edit#how-to-add-games-to-the-wish-list)**
 5. **[How to purchase a game?](https://github.com/ahmedamshan/technical-writer-ahmed/wiki/Getting-Started-With-Steam/_edit#how-to-purchase-a-game)**
 6. **[How to start a game?](https://github.com/ahmedamshan/technical-writer-ahmed/wiki/Getting-Started-With-Steam/_edit#how-to-start-a-game)**
