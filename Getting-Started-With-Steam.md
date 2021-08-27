@@ -22,10 +22,21 @@ To be able to add friends, you need to log into your Steam account.
 ### Steps:
 1. Open the **Steam** client.
 2. Click on the footer of the client menu, where it says **Friends&Chat**.
+
+![image](https://github.com/ahmedamshan/technical-writer-ahmed/blob/main/add%20a%20game.png)
+
 3. Click on the Add Friend icon.
-4. You will be directed, to the **Add Friends** Menu, where you can input your friend's profile name. 
+
+![image](https://github.com/ahmedamshan/technical-writer-ahmed/blob/main/friends.png)
+
+4. You will be directed, to the **Add Friends** Menu, where you can input your friend's profile name.
+
+![image](https://github.com/ahmedamshan/technical-writer-ahmed/blob/main/or%20try%20searching.png)
+
 5. After input, press **Enter**. It will display users found with that username.
 6. When you find your friend, click on the **Add as Friend** button.
+
+![image](https://github.com/ahmedamshan/technical-writer-ahmed/blob/main/user.png)
  
 _**Note**_: Once you click the button, a friend request is sent. They have to accept it to become friends.
 ### How to search for games?
@@ -34,6 +45,9 @@ To be able to search for games, you need to log into your Steam account.
 ### Steps:
 1. Open the **Steam** client.
 2. Go to the **Search** field.
+
+![image](https://github.com/ahmedamshan/technical-writer-ahmed/blob/main/your%20store.png)
+
 3. Write the name of the game.
 
 _**Note**_: If the game is available in Steam, it will show up on the screen.
@@ -46,7 +60,12 @@ To add a game to your wish list, you need to log into your Steam account.
 2. Select it to open its profile.
 3. Click on the **Add to your wish list** button.
 
+![image](https://github.com/ahmedamshan/technical-writer-ahmed/blob/main/add%20to%20your%20wishlist.png)
+
 After successfully adding to the Wishlist, it will display the below screen.
+
+![image](https://github.com/ahmedamshan/technical-writer-ahmed/blob/main/on%20wishlist.png)
+
 _**Result**_: You will now see the game on your Wishlist.
 ### How to purchase a game?
 ### Prerequisites:
