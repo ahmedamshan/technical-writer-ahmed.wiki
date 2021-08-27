@@ -5,7 +5,7 @@ In this topic, you will learn how to get started with Steam. Here are the featur
 3. **[How to search for games?](https://github.com/ahmedamshan/technical-writer-ahmed/wiki/Getting-Started-With-Steam#how-to-search-for-games)**
 4. **[How to add games to your wish list?](https://github.com/ahmedamshan/technical-writer-ahmed/wiki/Getting-Started-With-Steam#how-to-add-games-to-the-wish-list)**
 5. **[How to purchase a game?](https://github.com/ahmedamshan/technical-writer-ahmed/wiki/Getting-Started-With-Steam#how-to-purchase-a-game)**
-6. **[How to start a game?](https://github.com/ahmedamshan/technical-writer-ahmed/wiki/Getting-Started-With-Steam/_edit#how-to-start-a-game)**
+6. **[How to start a game?](https://github.com/ahmedamshan/technical-writer-ahmed/wiki/Getting-Started-With-Steam#how-to-start-a-game)**
 ### What is Steam, and its uses?
 **Steam** is a free cloud-based gaming library. It is an online platform that allows its users to:
 * Purchase, play, and discuss games.
