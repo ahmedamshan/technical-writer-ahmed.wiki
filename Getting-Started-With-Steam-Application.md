@@ -75,7 +75,12 @@ To purchase a game, you need to be log into your Steam account.
 2. Select it to open its profile.
 3. Scroll down until you see **Add to Cart** button.
 4. Click on **Add to Cart** button.
+
+![image](https://github.com/ahmedamshan/technical-writer-ahmed/blob/main/buy%20worms%20armageddon.png)
+
 5. Then click on the **Purchase for me** option.
+
+![image](https://github.com/ahmedamshan/technical-writer-ahmed/blob/main/estimated%20total.png)
 
 _**Note**_: It will redirect you to the Payment Info screen.
 1. Select your payment method and input the required information.
@@ -92,6 +97,10 @@ To start the game, you need to log into your Steam account and own at least a ga
 2. On the left side of the screen, you see all of your games in your library. Select the game you wish to start.
 3. Click on **Play**.
 
+![image](https://github.com/ahmedamshan/technical-writer-ahmed/blob/main/store%20library%20community.png)
+
 _**Result**_: The game will start.
 ### Summary:
 Thanks to Steam, you can enjoy a gaming experience on all major operating systems. New games are frequently added, and if you still need convincing on whether or not a Steam account is worth it, here is an information graphic showing the number of games released on Steam in the years between 2014 and 2019.
+
+![image](https://github.com/ahmedamshan/technical-writer-ahmed/blob/main/number%20of%20games%20released.png)
