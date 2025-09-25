@@ -1,5 +1,3 @@
-## Sketch application on macOS: A quick start guide
-
 ### Concept: What is Sketch?
 
 Sketch is a vector graphics editor used for UI/UX design on macOS. It’s intuitive, so first-time users can get familiar quickly. You can extend Sketch with third-party plugins as needed.  
