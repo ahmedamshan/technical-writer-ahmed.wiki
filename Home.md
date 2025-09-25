@@ -1,1 +1,1 @@
-# Welcome to the Technical Writer Ahmed's wiki!
+# Welcome to Technical Writer Ahmed's wiki!
