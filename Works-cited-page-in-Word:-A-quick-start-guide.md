@@ -1,5 +1,3 @@
-# Works cited page in Word: A quick start guide
-
 ## Concept: What is a Works Cited page?
 In MLA style, the Works Cited page lists the sources you referenced in your paper and appears at the end of the document. Word includes built-in tools to manage citations and generate a Works Cited list.
 
