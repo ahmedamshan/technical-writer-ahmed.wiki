@@ -1,4 +1,4 @@
-# API Technical Writer Ahmed — Home
+# API Technical Writer: Ahmed
 
 Welcome! This page lists every article in the wiki.
 
