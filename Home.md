@@ -1,15 +1,26 @@
-# Senior Technical Writer: Ahmed
+# Ahmed Amshan — Senior Technical Writer
 
-Welcome! This page lists every article in the wiki.
+Senior Technical Writer with 6+ years of experience in API documentation, docs-as-code, and structured authoring. Specialist in OpenAPI/Swagger, MadCap Flare, DITA/XML, and Salesforce Knowledge. Documented 20+ REST APIs across networking and enterprise software products at Cisco Systems and Advantive. This portfolio demonstrates writing across three document types: API reference, OpenAPI specifications, and end-user quick start guides.
 
-## All Pages
+📧 ahmedamshan@gmail.com | 🔗 [LinkedIn](https://linkedin.com/in/ahmed-amshan-50345960)
 
-- [SWAPI API Overview Document](https://github.com/ahmedamshan/technical-writer-ahmed/wiki/SWAPI-API-Overview-Document)
-- [SWAPI API Reference Document](https://github.com/ahmedamshan/technical-writer-ahmed/wiki/SWAPI-API-Reference-Document)
-- [SWAPI OpenAPI Specification](https://github.com/ahmedamshan/technical-writer-ahmed/wiki/SWAPI-OpenAPI-Specification)
-- [Getting Started with Steam](https://github.com/ahmedamshan/technical-writer-ahmed/wiki/Getting-Started-with-Steam)
-- [Sketch Application on macOS: a Quick Start guide](https://github.com/ahmedamshan/technical-writer-ahmed/wiki/Sketch-Application-on-macOS-a-Quick-Start-guide)
-- [Works Cited Page in Word: A Quick Start Guide](https://github.com/ahmedamshan/technical-writer-ahmed/wiki/Works-cited-page-in-Word-A-quick-start-guide)
+---
+
+## 🧩 API Documentation
+
+| Document | Description |
+|----------|-------------|
+| [SWAPI API Overview](https://github.com/ahmedamshan/technical-writer-ahmed/wiki/SWAPI-API-Overview-Document) | Conceptual overview of the Star Wars API — architecture, authentication, pagination, and rate limiting |
+| [SWAPI API Reference](https://github.com/ahmedamshan/technical-writer-ahmed/wiki/SWAPI-API-Reference-Document) | Full endpoint reference for the People and Films resources with parameters, responses, and examples |
+| [SWAPI OpenAPI Specification](https://github.com/ahmedamshan/technical-writer-ahmed/wiki/SWAPI-OpenAPI-Specification) | Formal OpenAPI 3.0.3 YAML spec with live interactive Swagger UI |
+
+## 🚀 Quick Start Guides
+
+| Document | Description |
+|----------|-------------|
+| [Getting Started with Steam](https://github.com/ahmedamshan/technical-writer-ahmed/wiki/Getting-Started-with-Steam) | Task-based guide for installing Steam and setting up a gaming account |
+| [Sketch Application on macOS](https://github.com/ahmedamshan/technical-writer-ahmed/wiki/Sketch-Application-on-macOS-a-Quick-Start-guide) | Quick start guide for downloading Sketch, starting a project, and using core design tools |
+| [Works Cited Page in Word](https://github.com/ahmedamshan/technical-writer-ahmed/wiki/Works-cited-page-in-Word-A-quick-start-guide) | Step-by-step guide for creating an MLA Works Cited page using Microsoft Word's citation tools |
 
 ---
 
