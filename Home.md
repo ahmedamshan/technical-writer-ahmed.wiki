@@ -1,4 +1,4 @@
-# Senior Technical Writer | Salesforce Platform Expert | Docs-as-Code | API Documentation: Ahmed
+# Senior Technical Writer: Ahmed
 
 Welcome! This page lists every article in the wiki.
 
