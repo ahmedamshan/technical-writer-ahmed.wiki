@@ -10,5 +10,5 @@
 
 ## 🚀 Quick Start Guides
 - [Getting Started with Steam](Getting-Started-with-Steam)
-- [Sketch Application on macOS: a Quick Start guide](https://github.com/ahmedamshan/technical-writer-ahmed/wiki/Sketch-Application-on-macOS:-a-Quick-Start-guide)
-- [Works-cited-page-in-Word:-A-quick-start-guide](https://github.com/ahmedamshan/technical-writer-ahmed/wiki/Works-cited-page-in-Word:-A-quick-start-guide)
+- [Sketch Application on macOS: a Quick Start guide](Sketch-Application-on-macOS-a-Quick-Start-guide)
+- [Works Cited Page in Word: A Quick Start Guide](Works-cited-page-in-Word-A-quick-start-guide)
