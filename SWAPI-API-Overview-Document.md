@@ -24,7 +24,7 @@ Welcome to **SWAPI**, the Star Wars API. You can use SWAPI to retrieve Star Wars
 Before you start using SWAPI, ensure you have:
 
 - ✓ An internet connection.
-- ✓ An HTTP client, such as curl, HTTPie, or Postman.
+- ✓ An HTTP client, such as [curl](https://curl.se/docs/), [HTTPie](https://httpie.io/docs), or [Postman](https://www.postman.com/downloads/). New to curl? Use Postman as a GUI alternative.
 - ✓ A programming environment if you want to use code examples (Python 3.7+ or Node.js 14+).
 
 > **Tip**: New to APIs? Start with curl in your terminal or use a GUI tool like Postman to explore SWAPI interactively before writing code.
@@ -39,6 +39,14 @@ To use SWAPI, follow these steps:
 2. **Build a URL** using the pattern `/api/{resource}/{id}/`.
 3. **Send a GET request** to retrieve the data.
 4. **Parse the JSON response** in your application.
+
+**Verify connectivity**: Before proceeding, confirm you can reach the API:
+
+```bash
+curl https://swapi.py4e.com/api/
+```
+
+You should receive a `200 OK` with a JSON object listing all available resource URLs. If you get an error, check your internet connection or try the URL in your browser.
 
 > **Important**: In this documentation, curly braces `{like_this}` indicate **placeholders** that you replace with actual values. For example, replace `{id}` with `1` to get `/api/people/1/`.
 
