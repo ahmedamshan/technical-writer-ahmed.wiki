@@ -29,6 +29,15 @@ A formal **OpenAPI 3.0.3** specification for the [Star Wars API (SWAPI)](https:/
 | Interactive Swagger UI | 👉 [Open Swagger UI](https://ahmedamshan.github.io/technical-writer-ahmed/) |
 | Raw YAML file | 📄 [View openapi.yaml](https://github.com/ahmedamshan/technical-writer-ahmed/blob/main/docs/openapi.yaml) |
 
+## 🧪 How to use the Swagger UI
+
+1. Open [Swagger UI](https://ahmedamshan.github.io/technical-writer-ahmed/).
+2. Click any endpoint (for example, `GET /people/{id}/`) to expand it.
+3. Click **Try it out**, enter an ID (such as `1`), then click **Execute**.
+4. Review the **Response body** and **Response code** returned by the live API.
+
+> **Tip**: No authentication is required. All endpoints can be tested directly in the browser.
+
 ---
 
 _Last updated: June 11, 2026_
