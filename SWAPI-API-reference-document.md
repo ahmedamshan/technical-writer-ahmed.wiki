@@ -4,6 +4,8 @@ This reference provides detailed documentation for all SWAPI endpoints, request 
 
 **Base URL**: `https://swapi.py4e.com/api/`
 
+> **Scope note**: This reference covers the **People** and **Films** resources as a portfolio sample. SWAPI also provides `/planets/`, `/species/`, `/vehicles/`, and `/starships/` — all follow the same URL patterns and response structures documented here.
+
 ---
 
 ## Resource: People
@@ -543,6 +545,24 @@ If your request fails, you receive one of these error responses:
   "detail": "Not found"
 }
 ```
+
+**429 Too Many Requests**: You've exceeded the rate limit of 10,000 requests per day.
+
+```json
+{
+  "detail": "Request was throttled. Expected available in 86400 seconds."
+}
+```
+
+> **Warning**: When you receive a 429 error, implement exponential backoff. Don't retry immediately or you'll extend your lockout period.
+
+---
+
+### Search films
+
+The `?search=` parameter is not supported for Films. To find a specific film, use the list endpoint and filter by `title` or `episode_id` in your code, or request a film directly by its numeric ID.
+
+> **Note**: This differs from the People resource, which does support `?search=`. Use `/api/films/{id}/` directly if you know the film ID.
 
 ---
 
