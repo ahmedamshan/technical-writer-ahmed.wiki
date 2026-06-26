@@ -132,26 +132,10 @@ A successful request returns a `200 OK` status and a JSON object like this:
   "birth_year": "19BBY",
   "gender": "male",
   "homeworld": "https://swapi.py4e.com/api/planets/1/",
-  "films": [
-    "https://swapi.py4e.com/api/films/1/",
-    "https://swapi.py4e.com/api/films/2/",
-    "https://swapi.py4e.com/api/films/3/",
-    "https://swapi.py4e.com/api/films/6/",
-    "https://swapi.py4e.com/api/films/7/"
-  ],
-  "species": [
-    "https://swapi.py4e.com/api/species/1/"
-  ],
-  "vehicles": [
-    "https://swapi.py4e.com/api/vehicles/14/",
-    "https://swapi.py4e.com/api/vehicles/30/"
-  ],
-  "starships": [
-    "https://swapi.py4e.com/api/starships/12/",
-    "https://swapi.py4e.com/api/starships/22/"
-  ],
-  "created": "2014-12-09T13:50:51.644000Z",
-  "edited": "2014-12-20T21:17:56.891000Z",
+  "films": ["https://swapi.py4e.com/api/films/1/"],
+  "species": ["https://swapi.py4e.com/api/species/1/"],
+  "vehicles": ["https://swapi.py4e.com/api/vehicles/14/"],
+  "starships": ["https://swapi.py4e.com/api/starships/12/"],
   "url": "https://swapi.py4e.com/api/people/1/"
 }
 ```
@@ -163,17 +147,16 @@ A successful request returns a `200 OK` status and a JSON object like this:
 | `name` | String | The character's full name. |
 | `height` | String | Height in centimetres. |
 | `mass` | String | Weight in kilograms. |
-| `birth_year` | String | Birth year using the in-universe calendar. `BBY` = Before the Battle of Yavin; `ABY` = After. |
+| `birth_year` | String | Birth year using the in-universe calendar. BBY = Before the Battle of Yavin; ABY = After. |
 | `homeworld` | URL | Link to the character's home planet resource. |
 | `films` | Array of URLs | Links to every film the character appears in. |
-| `species` | Array of URLs | Links to species records. Empty if the character's species is unspecified. |
+| `species` | Array of URLs | Links to species records. Empty if unspecified. |
 | `vehicles` | Array of URLs | Links to vehicles the character has piloted. |
 | `starships` | Array of URLs | Links to starships the character has piloted. |
 | `url` | URL | The canonical URL for this resource. |
 
 > **Note:** Fields like `height` and `mass` are returned as strings, not
-> numbers. If you need to do arithmetic on them, convert them in your
-> application code.
+> numbers. Convert them in your application code if you need arithmetic.
 
 ---
 
@@ -189,32 +172,6 @@ In Luke's record, `homeworld` is a URL. Fetch it to get Tatooine's details:
 curl https://swapi.py4e.com/api/planets/1/
 ```
 
-**Response:**
-
-```json
-{
-  "name": "Tatooine",
-  "rotation_period": "23",
-  "orbital_period": "304",
-  "diameter": "10465",
-  "climate": "arid",
-  "gravity": "1 standard",
-  "terrain": "desert",
-  "surface_water": "1",
-  "population": "200000",
-  "residents": [
-    "https://swapi.py4e.com/api/people/1/",
-    "https://swapi.py4e.com/api/people/2/",
-    "https://swapi.py4e.com/api/people/4/"
-  ],
-  "films": [
-    "https://swapi.py4e.com/api/films/1/",
-    "https://swapi.py4e.com/api/films/3/"
-  ],
-  "url": "https://swapi.py4e.com/api/planets/1/"
-}
-```
-
 You can chain these requests as deeply as you need. This is how SWAPI is
 designed to be used.
 
@@ -223,11 +180,9 @@ designed to be used.
 ```python
 import requests
 
-# Fetch Luke Skywalker.
 luke = requests.get('https://swapi.py4e.com/api/people/1/').json()
 print(f"Name: {luke['name']}")
 
-# Follow the homeworld URL.
 homeworld = requests.get(luke['homeworld']).json()
 print(f"Homeworld: {homeworld['name']}")
 print(f"Climate: {homeworld['climate']}")
@@ -250,18 +205,12 @@ Climate: arid
 You're missing the trailing slash. SWAPI requires it.
 
 ```shell
-# Incorrect
-curl https://swapi.py4e.com/api/people/1
-
-# Correct
 curl https://swapi.py4e.com/api/people/1/
 ```
 
 ### I get a 404
 
-The resource ID doesn't exist. SWAPI has 82 people, 6 films, 60 planets, 37
-species, 39 vehicles, and 36 starships. Use the search endpoint to find a
-valid ID:
+Use the search endpoint to find valid IDs:
 
 ```shell
 curl "https://swapi.py4e.com/api/people/?search=vader"
@@ -269,14 +218,10 @@ curl "https://swapi.py4e.com/api/people/?search=vader"
 
 ### I get a 429
 
-You've exceeded 10,000 requests for the day from your IP. Wait 24 hours or
-switch networks. For code solutions, see the
-[rate limit troubleshooting](SWAPI-API-Overview-Document#rate-limit-exceeded-429-error)
-section in the API overview.
+You've exceeded 10,000 requests for the day. Wait 24 hours or switch networks.
+See [rate limit troubleshooting](SWAPI-API-Overview-Document#rate-limit-exceeded-429-error) in the API overview.
 
 ### The response looks garbled in my terminal
-
-Add a JSON formatter to make it readable:
 
 ```shell
 curl https://swapi.py4e.com/api/people/1/ | python3 -m json.tool
@@ -298,19 +243,10 @@ In this tutorial, you:
 
 ## What's next
 
-Now that you've made your first request, here are some things to try:
-
-- **Explore other resources.** Replace `people` with `films`, `planets`,
-  `species`, `vehicles`, or `starships` in the URL and use the same patterns.
-- **Try the search parameter.** Run
-  `curl "https://swapi.py4e.com/api/people/?search=skywalker"` to find all
-  Skywalkers.
-- **Paginate results.** Run `curl https://swapi.py4e.com/api/people/` to get
-  the first page of all characters, then follow the `next` URL to page through
-  the rest.
-- **Read the full reference.** See the
-  [SWAPI API Reference Document](SWAPI-API-Reference-Document) for complete
-  endpoint and field documentation.
+- **Explore other resources.** Replace `people` with `films`, `planets`, `species`, `vehicles`, or `starships`.
+- **Try the search parameter.** Run `curl "https://swapi.py4e.com/api/people/?search=skywalker"`.
+- **Paginate results.** Follow the `next` URL from `curl https://swapi.py4e.com/api/people/`.
+- **Read the full reference.** See the [SWAPI API Reference Document](SWAPI-API-Reference-Document).
 
 ---
 
