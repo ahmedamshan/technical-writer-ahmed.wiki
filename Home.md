@@ -13,6 +13,7 @@ Senior Technical Writer with 6+ years of experience in API documentation, docs-a
 | [SWAPI API Overview](https://github.com/ahmedamshan/technical-writer-ahmed/wiki/SWAPI-API-Overview-Document) | Conceptual overview of the Star Wars API — architecture, authentication, pagination, and rate limiting |
 | [SWAPI API Reference](https://github.com/ahmedamshan/technical-writer-ahmed/wiki/SWAPI-API-Reference-Document) | Full endpoint reference for the People and Films resources with parameters, responses, and examples |
 | [SWAPI OpenAPI Specification](https://github.com/ahmedamshan/technical-writer-ahmed/wiki/SWAPI-OpenAPI-Specification) | Formal OpenAPI 3.0.3 YAML spec with live interactive Swagger UI |
+| [Getting Started with SWAPI](https://github.com/ahmedamshan/technical-writer-ahmed/wiki/SWAPI-Getting-Started) | Step-by-step tutorial for making your first SWAPI request and reading JSON responses |
 
 ## 🚀 Quick Start Guides
 
@@ -24,5 +25,5 @@ Senior Technical Writer with 6+ years of experience in API documentation, docs-a
 
 ---
 
-_Last updated: June 11, 2026_
+_Last updated: June 26, 2026_
 
