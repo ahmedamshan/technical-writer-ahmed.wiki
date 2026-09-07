@@ -1,6 +1,6 @@
 # Ahmed Amshan — Senior Technical Writer
 
-Senior Technical Writer with 6+ years of experience in API documentation, docs-as-code, and structured authoring. Specialist in OpenAPI/Swagger, MadCap Flare, DITA/XML, and Salesforce Knowledge. Documented 20+ REST APIs across networking and enterprise software products at Cisco Systems and Advantive. This portfolio demonstrates writing across three document types: API reference, OpenAPI specifications, and end-user quick start guides.
+Senior Technical Writer with 6+ years of experience in API documentation, docs-as-code, structured authoring, and documentation information architecture. Specialist in OpenAPI/Swagger, MadCap Flare, DITA/XML, and Salesforce Knowledge. Documented 20+ REST APIs across networking and enterprise software products at Cisco Systems and Advantive. This portfolio demonstrates writing across four document types: API reference, OpenAPI specifications, end-user quick start guides, and documentation audits.
 
 📧 ahmedamshan@gmail.com | 🔗 [LinkedIn](https://linkedin.com/in/ahmed-amshan-50345960)
 
