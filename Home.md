@@ -23,7 +23,13 @@ Senior Technical Writer with 6+ years of experience in API documentation, docs-a
 | [Sketch Application on macOS](https://github.com/ahmedamshan/technical-writer-ahmed/wiki/Sketch-Application-on-macOS-a-Quick-Start-guide) | Quick start guide for downloading Sketch, starting a project, and using core design tools |
 | [Works Cited Page in Word](https://github.com/ahmedamshan/technical-writer-ahmed/wiki/Works-cited-page-in-Word-A-quick-start-guide) | Step-by-step guide for creating an MLA Works Cited page using Microsoft Word's citation tools |
 
+## 📐 Documentation Audit & Information Architecture
+
+| Document | Description |
+|----------|-------------|
+| [SvelteKit Documentation Audit and Recreation](https://github.com/ahmedamshan/technical-writer-ahmed/wiki/SvelteKit-Documentation-Audit-and-Recreation) | Audited and recreated 30 pages of the official SvelteKit docs on Astro Starlight — style guide, SEO checklist, and full before/after findings, with a [live site](https://ahmedamshan.netlify.app) and [PDF report](https://ahmedamshan.netlify.app/audit-report.pdf) |
+
 ---
 
-_Last updated: June 26, 2026_
+_Last updated: September 7, 2026_
 
