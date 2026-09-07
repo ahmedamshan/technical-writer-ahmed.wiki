@@ -75,3 +75,7 @@ Some of the more concrete issues caught along the way:
 
 Full page-by-page before/after rationale for all 30 pages, plus the style guide, SEO
 checklist, and QA checklist, are in the [audit report PDF](https://ahmedamshan.netlify.app/audit-report.pdf).
+
+---
+
+_Last updated: September 7, 2026_

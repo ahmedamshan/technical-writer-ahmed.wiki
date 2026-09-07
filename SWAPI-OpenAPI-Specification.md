@@ -2,7 +2,7 @@
 
 A formal **OpenAPI 3.0.3** specification for the [Star Wars API (SWAPI)](https://swapi.py4e.com), covering the **People** and **Films** resources. This spec was written as a portfolio piece to demonstrate API documentation skills using the OpenAPI standard.
 
-## � Spec Details
+## 🔧 Spec Details
 
 - **OpenAPI version:** 3.0.3
 - **Base URL:** `https://swapi.py4e.com/api`
@@ -22,7 +22,7 @@ A formal **OpenAPI 3.0.3** specification for the [Star Wars API (SWAPI)](https:/
 | Films  | GET    | `/films/{id}/`        | Get a film by ID         |
 | Films  | GET    | `/films/schema/`      | JSON schema for Films    |
 
-## � View the Specification
+## 👀 View the Specification
 
 | Format | Link |
 |--------|------|
