@@ -3,6 +3,9 @@
 ## 🏠 Overview
 - [Home](Home)
 
+## 🤖 AI Documentation Tooling
+- [verified-feature-docs (Claude skill)](https://github.com/ahmedamshan/technical-writing-skills)
+
 ## 🧩 API Docs
 - [SWAPI API Overview Document](SWAPI-API-Overview-Document)
 - [SWAPI API Reference Document](SWAPI-API-Reference-Document)
