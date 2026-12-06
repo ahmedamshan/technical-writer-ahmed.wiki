@@ -1,10 +1,16 @@
 # Ahmed Amshan — Senior Technical Writer
 
-Senior Technical Writer with 6+ years of experience in API documentation, docs-as-code, structured authoring, and documentation information architecture. Specialist in OpenAPI/Swagger, MadCap Flare, DITA/XML, and Salesforce Knowledge. Documented 20+ REST APIs across networking and enterprise software products at Cisco Systems and Advantive. This portfolio demonstrates writing across four document types: API reference, OpenAPI specifications, end-user quick start guides, and documentation audits.
+Senior Technical Writer with 6+ years of experience in API documentation, docs-as-code, structured authoring, and documentation information architecture. Specialist in OpenAPI/Swagger, MadCap Flare, DITA/XML, and Salesforce Knowledge. Documented 20+ REST APIs across networking and enterprise software products at Cisco Systems and Advantive. This portfolio demonstrates AI-assisted documentation tooling and writing across four document types: API reference, OpenAPI specifications, end-user quick start guides, and documentation audits.
 
 📧 ahmedamshan@gmail.com | 🔗 [LinkedIn](https://linkedin.com/in/ahmed-amshan-50345960)
 
 ---
+
+## 🤖 AI-Assisted Documentation Tooling
+
+| Project | Description |
+|---------|-------------|
+| [verified-feature-docs (Claude skill)](https://github.com/ahmedamshan/technical-writing-skills) | A Claude skill that turns a feature ticket, its acceptance criteria and the code change into review-ready DITA topics, with a verification ledger that traces every claim to evidence and an open-items list for the PM. Includes a golden example, test cases, Python checkers and GitHub Actions CI |
 
 ## 🧩 API Documentation
 
@@ -31,5 +37,5 @@ Senior Technical Writer with 6+ years of experience in API documentation, docs-a
 
 ---
 
-_Last updated: September 7, 2026_
+_Last updated: December 6, 2026_
 
