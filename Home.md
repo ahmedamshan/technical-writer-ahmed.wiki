@@ -1,6 +1,10 @@
 # Ahmed Amshan — Senior Technical Writer
 
-Senior Technical Writer with 6+ years of experience in API documentation, docs-as-code, structured authoring, and documentation information architecture. Specialist in OpenAPI/Swagger, MadCap Flare, DITA/XML, and Salesforce Knowledge. Documented 20+ REST APIs across networking and enterprise software products at Cisco Systems and Advantive. This portfolio demonstrates AI-assisted documentation tooling and writing across four document types: API reference, OpenAPI specifications, end-user quick start guides, and documentation audits.
+Senior Technical Writer since 2017, specializing in DITA/XML structured authoring, API documentation (OpenAPI/Swagger), docs-as-code, documentation information architecture, and AI-assisted documentation workflows with Claude Code and MCP. Specialist in Oxygen XML Editor, MadCap Flare, and Salesforce Knowledge. Documented 20+ REST APIs across networking and enterprise software products at Cisco Systems and Advantive.
+
+Most recently, at Advantive (Apr 2025 to Oct 2026), I led documentation for two product lines, Kiwiplan ESP (ERP for corrugated packaging plants) and VeraCore (warehouse and fulfillment), in MadCap Flare and Salesforce Knowledge. I ran an AI-assisted workflow in which every draft was verified against the ticket, acceptance criteria, and source code before review.
+
+This portfolio demonstrates AI-assisted documentation tooling and writing across four document types: API reference, OpenAPI specifications, end-user quick start guides, and documentation audits.
 
 📧 ahmedamshan@gmail.com | 🔗 [LinkedIn](https://linkedin.com/in/ahmed-amshan-50345960)
 
